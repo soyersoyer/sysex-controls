@@ -348,6 +348,21 @@
     <file preprocess="xml-stripblanks">nanokey2/nk2-pitch-bend-page.ui</file>
     <file preprocess="xml-stripblanks">nanokey2/nk2-scene-page.ui</file>
 
+    <file preprocess="xml-stripblanks">nanokeyfold/nkf-arpeggiator-page.ui</file>
+    <file preprocess="xml-stripblanks">nanokeyfold/nkf-book.ui</file>
+    <file preprocess="xml-stripblanks">nanokeyfold/nkf-button-page.ui</file>
+    <file preprocess="xml-stripblanks">nanokeyfold/nkf-global-page.ui</file>
+    <file preprocess="xml-stripblanks">nanokeyfold/nkf-key-page.ui</file>
+    <file preprocess="xml-stripblanks">nanokeyfold/nkf-keyboard-page.ui</file>
+    <file preprocess="xml-stripblanks">nanokeyfold/nkf-keys-page.ui</file>
+    <file preprocess="xml-stripblanks">nanokeyfold/nkf-power-management-page.ui</file>
+    <file preprocess="xml-stripblanks">nanokeyfold/nkf-scale-page.ui</file>
+    <file preprocess="xml-stripblanks">nanokeyfold/nkf-scene-page.ui</file>
+    <file preprocess="xml-stripblanks">nanokeyfold/nkf-scenes-page.ui</file>
+    <file preprocess="xml-stripblanks">nanokeyfold/nkf-touch-cc-page.ui</file>
+    <file preprocess="xml-stripblanks">nanokeyfold/nkf-touch-keyboard-page.ui</file>
+    <file preprocess="xml-stripblanks">nanokeyfold/nkf-touch-pitch-mod-page.ui</file>
+
     <file preprocess="xml-stripblanks">nanokeystudio/nks-book.ui</file>
     <file preprocess="xml-stripblanks">nanokeystudio/nks-button-page.ui</file>
     <file preprocess="xml-stripblanks">nanokeystudio/nks-global-page.ui</file>
