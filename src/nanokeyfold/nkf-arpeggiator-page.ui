@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<interface>
+  <requires lib="gtk" version="4.0"/>
+  <requires lib="libadwaita" version="1.0"/>
+  <template class="NkfArpeggiatorPage" parent="ScNavigationPage">
+    <property name="title" translatable="yes">Arpeggiator</property>
+    <property name="child">
+      <object class="AdwToolbarView">
+        <child type="top"><object class="AdwHeaderBar"/></child>
+        <property name="content">
+          <object class="ScPreferencesPage">
+
+            <child>
+              <object class="AdwPreferencesGroup">
+
+                <child>
+                  <object class="AdwSwitchRow">
+                    <child><object class="MmControl"><property name="id">0x00</property></object></child>
+                    <property name="title" translatable="yes">Enabled</property>
+                  </object>
+                </child>
+
+              </object>
+            </child>
+
+            <child>
+              <object class="AdwPreferencesGroup">
+
+                <child>
+                  <object class="AdwSwitchRow">
+                    <child><object class="MmControl"><property name="id">0x01</property></object></child>
+                    <property name="title" translatable="yes">Latch</property>
+                  </object>
+                </child>
+
+                <child>
+                  <object class="ScComboRow">
+                    <child><object class="MmControl"><property name="id">0x02</property></object></child>
+                    <property name="title" translatable="yes">Type</property>
+                    <property name="model">
+                      <object class="ScControlValueList">
+                        <items>
+                          <item>Up</item>
+                          <item>Down</item>
+                          <item>Alt 1</item>
+                          <item>Alt 2</item>
+                          <item>Random</item>
+                          <item>Trigger</item>
+                        </items>
+                      </object>
+                    </property>
+                  </object>
+                </child>
+
+                <child>
+                  <object class="AdwSpinRow">
+                    <child>
+                      <object class="MmControl">
+                        <property name="id">0x03</property>
+                        <property name="value-offset">1</property>
+                      </object>
+                    </child>
+                    <property name="title" translatable="yes">Octave</property>
+                    <property name="adjustment">
+                      <object class="GtkAdjustment">
+                        <property name="lower">1</property>
+                        <property name="upper">4</property>
+                        <property name="page-increment">1</property>
+                        <property name="step-increment">1</property>
+                      </object>
+                    </property>
+                  </object>
+                </child>
+
+                <child>
+                  <object class="AdwSpinRow">
+                    <child>
+                      <object class="MmControl">
+                        <property name="id">0x04</property>
+                        <property name="value-offset">1</property>
+                      </object>
+                    </child>
+                    <property name="title" translatable="yes">Pattern</property>
+                    <property name="adjustment">
+                      <object class="GtkAdjustment">
+                        <property name="lower">1</property>
+                        <property name="upper">15</property>
+                        <property name="page-increment">1</property>
+                        <property name="step-increment">1</property>
+                      </object>
+                    </property>
+                  </object>
+                </child>
+
+                <child>
+                  <object class="ScComboRow">
+                    <child><object class="MmControl"><property name="id">0x05</property></object></child>
+                    <property name="title" translatable="yes">Rate</property>
+                    <property name="model">
+                      <object class="ScControlValueList">
+                        <items>
+                          <item>1/64</item>
+                          <item>1/48</item>
+                          <item>1/32</item>
+                          <item>1/24</item>
+                          <item>1/16</item>
+                          <item>1/12</item>
+                          <item>1/8</item>
+                          <item>1/6</item>
+                          <item>1/4</item>
+                          <item>1/3</item>
+                          <item>1/2</item>
+                          <item>2/3</item>
+                          <item>1/1</item>
+                        </items>
+                      </object>
+                    </property>
+                  </object>
+                </child>
+
+                <child>
+                  <object class="ScComboRow">
+                    <child><object class="MmControl"><property name="id">0x06</property></object></child>
+                    <property name="title" translatable="yes">Gate Time</property>
+                    <property name="model">
+                      <object class="ScControlValueList">
+                        <items>
+                          <item>-100</item>
+                          <item>-80</item>
+                          <item>-60</item>
+                          <item>-40</item>
+                          <item>-20</item>
+                          <item>0</item>
+                          <item>20</item>
+                          <item>40</item>
+                          <item>60</item>
+                          <item>80</item>
+                          <item>100</item>
+                        </items>
+                      </object>
+                    </property>
+                  </object>
+                </child>
+
+                <child>
+                  <object class="AdwSwitchRow">
+                    <child><object class="MmControl"><property name="id">0x07</property></object></child>
+                    <property name="title" translatable="yes">Key Sync</property>
+                  </object>
+                </child>
+
+              </object>
+            </child>
+
+          </object>
+        </property>
+      </object>
+    </property>
+
+  </template>
+</interface>

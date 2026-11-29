@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<interface>
+  <requires lib="gtk" version="4.0"/>
+  <requires lib="libadwaita" version="1.0"/>
+  <template class="NkfScalePage" parent="ScNavigationPage">
+    <property name="title" translatable="yes">Scale</property>
+    <property name="child">
+      <object class="AdwToolbarView">
+        <child type="top"><object class="AdwHeaderBar"/></child>
+        <property name="content">
+          <object class="ScPreferencesPage">
+
+            <child>
+              <object class="AdwPreferencesGroup">
+                <property name="title" translatable="yes">Scale</property>
+
+                <child>
+                  <object class="ScComboRow">
+                    <child><object class="MmControl"><property name="id">0x00</property></object></child>
+                    <property name="title" translatable="yes">Type</property>
+                    <property name="model">
+                      <object class="ScControlValueList">
+                        <items>
+                          <item>Ionian</item>
+                          <item>Lydian</item>
+                          <item>Aeolian</item>
+                          <item>Dorian</item>
+                          <item>Phrygian</item>
+                          <item>MajorBlues</item>
+                          <item>MinorBlues</item>
+                          <item>MajorPentatonic</item>
+                          <item>MinorPentatonic</item>
+                          <item>RagaBhairav</item>
+                          <item>Ryukyu</item>
+                          <item>Chinese</item>
+                          <item>BassLine</item>
+                          <item>WholeTone</item>
+                          <item>5thInterval</item>
+                        </items>
+                      </object>
+                    </property>
+                  </object>
+                </child>
+
+                <child>
+                  <object class="ScComboRow">
+                    <child><object class="MmControl"><property name="id">0x01</property></object></child>
+                    <property name="title" translatable="yes">Key</property>
+                    <property name="model">
+                      <object class="ScControlValueList">
+                        <items>
+                          <item>C</item>
+                          <item>C#</item>
+                          <item>D</item>
+                          <item>D#</item>
+                          <item>E</item>
+                          <item>F</item>
+                          <item>F#</item>
+                          <item>G</item>
+                          <item>G#</item>
+                          <item>A</item>
+                          <item>A#</item>
+                          <item>B</item>
+                        </items>
+                      </object>
+                    </property>
+                  </object>
+                </child>
+
+                <child>
+                  <object class="ScComboRow">
+                    <child><object class="MmControl"><property name="id">0x02</property></object></child>
+                    <property name="title" translatable="yes">Step</property>
+                    <property name="model">
+                      <object class="ScControlValueList">
+                        <items>
+                          <item>1</item>
+                          <item>2</item>
+                          <item>3</item>
+                          <item>4</item>
+                          <item>5</item>
+                          <item>6</item>
+                          <item>7</item>
+                        </items>
+                      </object>
+                    </property>
+                  </object>
+                </child>
+
+              </object>
+            </child>
+
+          </object>
+        </property>
+      </object>
+    </property>
+
+  </template>
+</interface>

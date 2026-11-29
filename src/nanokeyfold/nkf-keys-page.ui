@@ -1,0 +1,250 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<interface>
+  <requires lib="gtk" version="4.0"/>
+  <requires lib="libadwaita" version="1.0"/>
+  <template class="NkfKeysPage" parent="ScNavigationPage">
+    <property name="title" translatable="yes">CC / PC Keys</property>
+    <property name="child">
+      <object class="AdwToolbarView">
+        <child type="top"><object class="AdwHeaderBar"/></child>
+        <property name="content">
+          <object class="ScPreferencesPage">
+
+            <child>
+              <object class="AdwPreferencesGroup">
+
+                <child>
+                  <object class="ScActionRow">
+                    <property name="title" translatable="yes">Key 1</property>
+                    <property name="control-id-offset">0x00</property>
+                    <property name="target-page">NkfKeyPage</property>
+                    <signal name="activated" handler="sc_action_nav_push"/>
+                  </object>
+                </child>
+
+                <child>
+                  <object class="ScActionRow">
+                    <property name="title" translatable="yes">Key 2</property>
+                    <property name="control-id-offset">0x08</property>
+                    <property name="target-page">NkfKeyPage</property>
+                    <signal name="activated" handler="sc_action_nav_push"/>
+                  </object>
+                </child>
+
+                <child>
+                  <object class="ScActionRow">
+                    <property name="title" translatable="yes">Key 3</property>
+                    <property name="control-id-offset">0x10</property>
+                    <property name="target-page">NkfKeyPage</property>
+                    <signal name="activated" handler="sc_action_nav_push"/>
+                  </object>
+                </child>
+
+                <child>
+                  <object class="ScActionRow">
+                    <property name="title" translatable="yes">Key 4</property>
+                    <property name="control-id-offset">0x18</property>
+                    <property name="target-page">NkfKeyPage</property>
+                    <signal name="activated" handler="sc_action_nav_push"/>
+                  </object>
+                </child>
+
+                <child>
+                  <object class="ScActionRow">
+                    <property name="title" translatable="yes">Key 5</property>
+                    <property name="control-id-offset">0x20</property>
+                    <property name="target-page">NkfKeyPage</property>
+                    <signal name="activated" handler="sc_action_nav_push"/>
+                  </object>
+                </child>
+
+                <child>
+                  <object class="ScActionRow">
+                    <property name="title" translatable="yes">Key 6</property>
+                    <property name="control-id-offset">0x28</property>
+                    <property name="target-page">NkfKeyPage</property>
+                    <signal name="activated" handler="sc_action_nav_push"/>
+                  </object>
+                </child>
+
+                <child>
+                  <object class="ScActionRow">
+                    <property name="title" translatable="yes">Key 7</property>
+                    <property name="control-id-offset">0x30</property>
+                    <property name="target-page">NkfKeyPage</property>
+                    <signal name="activated" handler="sc_action_nav_push"/>
+                  </object>
+                </child>
+
+                <child>
+                  <object class="ScActionRow">
+                    <property name="title" translatable="yes">Key 8</property>
+                    <property name="control-id-offset">0x38</property>
+                    <property name="target-page">NkfKeyPage</property>
+                    <signal name="activated" handler="sc_action_nav_push"/>
+                  </object>
+                </child>
+
+                <child>
+                  <object class="ScActionRow">
+                    <property name="title" translatable="yes">Key 9</property>
+                    <property name="control-id-offset">0x40</property>
+                    <property name="target-page">NkfKeyPage</property>
+                    <signal name="activated" handler="sc_action_nav_push"/>
+                  </object>
+                </child>
+
+                <child>
+                  <object class="ScActionRow">
+                    <property name="title" translatable="yes">Key 10</property>
+                    <property name="control-id-offset">0x48</property>
+                    <property name="target-page">NkfKeyPage</property>
+                    <signal name="activated" handler="sc_action_nav_push"/>
+                  </object>
+                </child>
+
+                <child>
+                  <object class="ScActionRow">
+                    <property name="title" translatable="yes">Key 11</property>
+                    <property name="control-id-offset">0x50</property>
+                    <property name="target-page">NkfKeyPage</property>
+                    <signal name="activated" handler="sc_action_nav_push"/>
+                  </object>
+                </child>
+
+                <child>
+                  <object class="ScActionRow">
+                    <property name="title" translatable="yes">Key 12</property>
+                    <property name="control-id-offset">0x58</property>
+                    <property name="target-page">NkfKeyPage</property>
+                    <signal name="activated" handler="sc_action_nav_push"/>
+                  </object>
+                </child>
+
+                <child>
+                  <object class="ScActionRow">
+                    <property name="title" translatable="yes">Key 13</property>
+                    <property name="control-id-offset">0x60</property>
+                    <property name="target-page">NkfKeyPage</property>
+                    <signal name="activated" handler="sc_action_nav_push"/>
+                  </object>
+                </child>
+
+                <child>
+                  <object class="ScActionRow">
+                    <property name="title" translatable="yes">Key 14</property>
+                    <property name="control-id-offset">0x68</property>
+                    <property name="target-page">NkfKeyPage</property>
+                    <signal name="activated" handler="sc_action_nav_push"/>
+                  </object>
+                </child>
+
+                <child>
+                  <object class="ScActionRow">
+                    <property name="title" translatable="yes">Key 15</property>
+                    <property name="control-id-offset">0x70</property>
+                    <property name="target-page">NkfKeyPage</property>
+                    <signal name="activated" handler="sc_action_nav_push"/>
+                  </object>
+                </child>
+
+                <child>
+                  <object class="ScActionRow">
+                    <property name="title" translatable="yes">Key 16</property>
+                    <property name="control-id-offset">0x78</property>
+                    <property name="target-page">NkfKeyPage</property>
+                    <signal name="activated" handler="sc_action_nav_push"/>
+                  </object>
+                </child>
+
+                <child>
+                  <object class="ScActionRow">
+                    <property name="title" translatable="yes">Key 17</property>
+                    <property name="control-id-offset">0x80</property>
+                    <property name="target-page">NkfKeyPage</property>
+                    <signal name="activated" handler="sc_action_nav_push"/>
+                  </object>
+                </child>
+
+                <child>
+                  <object class="ScActionRow">
+                    <property name="title" translatable="yes">Key 18</property>
+                    <property name="control-id-offset">0x88</property>
+                    <property name="target-page">NkfKeyPage</property>
+                    <signal name="activated" handler="sc_action_nav_push"/>
+                  </object>
+                </child>
+
+                <child>
+                  <object class="ScActionRow">
+                    <property name="title" translatable="yes">Key 19</property>
+                    <property name="control-id-offset">0x90</property>
+                    <property name="target-page">NkfKeyPage</property>
+                    <signal name="activated" handler="sc_action_nav_push"/>
+                  </object>
+                </child>
+
+                <child>
+                  <object class="ScActionRow">
+                    <property name="title" translatable="yes">Key 20</property>
+                    <property name="control-id-offset">0x98</property>
+                    <property name="target-page">NkfKeyPage</property>
+                    <signal name="activated" handler="sc_action_nav_push"/>
+                  </object>
+                </child>
+
+                <child>
+                  <object class="ScActionRow">
+                    <property name="title" translatable="yes">Key 21</property>
+                    <property name="control-id-offset">0xa0</property>
+                    <property name="target-page">NkfKeyPage</property>
+                    <signal name="activated" handler="sc_action_nav_push"/>
+                  </object>
+                </child>
+
+                <child>
+                  <object class="ScActionRow">
+                    <property name="title" translatable="yes">Key 22</property>
+                    <property name="control-id-offset">0xa8</property>
+                    <property name="target-page">NkfKeyPage</property>
+                    <signal name="activated" handler="sc_action_nav_push"/>
+                  </object>
+                </child>
+
+                <child>
+                  <object class="ScActionRow">
+                    <property name="title" translatable="yes">Key 23</property>
+                    <property name="control-id-offset">0xb0</property>
+                    <property name="target-page">NkfKeyPage</property>
+                    <signal name="activated" handler="sc_action_nav_push"/>
+                  </object>
+                </child>
+
+                <child>
+                  <object class="ScActionRow">
+                    <property name="title" translatable="yes">Key 24</property>
+                    <property name="control-id-offset">0xb8</property>
+                    <property name="target-page">NkfKeyPage</property>
+                    <signal name="activated" handler="sc_action_nav_push"/>
+                  </object>
+                </child>
+
+                <child>
+                  <object class="ScActionRow">
+                    <property name="title" translatable="yes">Key 25</property>
+                    <property name="control-id-offset">0xc0</property>
+                    <property name="target-page">NkfKeyPage</property>
+                    <signal name="activated" handler="sc_action_nav_push"/>
+                  </object>
+                </child>
+
+              </object>
+            </child>
+
+          </object>
+        </property>
+      </object>
+    </property>
+
+  </template>
+</interface>

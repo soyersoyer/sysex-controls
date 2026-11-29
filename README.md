@@ -43,6 +43,7 @@ These might also work, but have not been tested yet:
 - Korg nanoPAD
 - Korg nanoKEY Studio
 - Korg nanoKONTROL Studio
+- Korg nanoKEY Fold
 
 It doesn't support the KeyStep / BeatStep Pro sequencer banks, BeatStep Pro presets and the DrumBrute/MiniBrute banks yet.
 
