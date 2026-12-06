@@ -21,6 +21,7 @@
 #include "keystep32/ks32-book.h"
 #include "keystep37/ks37-book.h"
 #include "keysteppro/ksp-book.h"
+#include "lpd8/lpd8-book.h"
 #include "microlab/microlab-book.h"
 #include "microlab3/microlab3-book.h"
 #include "minibrute2/mb2-book.h"
@@ -73,6 +74,7 @@ static controller_t controllers[] = {
   {"Arturia KeyStep 32", "KeyStep 32", ks32_book_get_type},
   {"Arturia KeyStep 37", "KeyStep 37", ks37_book_get_type},
   {"KeyStep Pro", "KeyStep Pro", ksp_book_get_type},
+  {"LPD8", "LPD8", lpd8_book_get_type},
   {"Arturia MicroLab", "MicroLab", microlab_book_get_type},
   //{"MicroLab mk3", "MicroLab3", microlab3_book_get_type},
   {"Arturia MiniBrute 2", "MiniBrute 2", mb2_book_get_type},

@@ -221,6 +221,13 @@
     <file preprocess="xml-stripblanks">keysteppro/ksp-touch-strip-page.ui</file>
     <file preprocess="xml-stripblanks">keysteppro/ksp-track-channel-page.ui</file>
 
+    <file preprocess="xml-stripblanks">lpd8/lpd8-book.ui</file>
+    <file preprocess="xml-stripblanks">lpd8/lpd8-knob.ui</file>
+    <file preprocess="xml-stripblanks">lpd8/lpd8-knob-page.ui</file>
+    <file preprocess="xml-stripblanks">lpd8/lpd8-pad.ui</file>
+    <file preprocess="xml-stripblanks">lpd8/lpd8-pad-page.ui</file>
+    <file preprocess="xml-stripblanks">lpd8/lpd8-program-page.ui</file>
+
     <file preprocess="xml-stripblanks">microlab/microlab-book.ui</file>
     <file preprocess="xml-stripblanks">microlab/microlab-hold-page.ui</file>
     <file preprocess="xml-stripblanks">microlab/microlab-keyboard-page.ui</file>
