@@ -880,6 +880,7 @@ enum korg_msg_type {
   KORG_WRITE_COMPLETE,
   KORG_WRITE_ERROR,
   KORG_SCENE_CHANGE,
+  KORG_PARAMETER_CHANGE,
 };
 
 static const uint8_t KORG_GLOBAL_SCENE_ID = 0xff;
@@ -902,6 +903,11 @@ typedef struct {
     struct {
       uint8_t scene_id;
     } scene;
+    struct {
+      uint8_t id;
+      uint8_t sub_id;
+      uint16_t value;
+    } parameter;
   };
 } korg_event_t;
 
@@ -1295,6 +1301,129 @@ korg_write_scene_q_nano_studio (uint8_t dev_id[4], uint8_t scene_id, uint8_t *qu
   return 0;
 }
 
+static bool
+parse_korg_message_micro (uint8_t *input, unsigned int len, korg_event_t *ev)
+{
+  int msg_len;
+
+  if (len < 1 || input[0] != 0xf0)
+    return false;
+
+  if (parse_korg_dev_inquiry (input, len, ev))
+    return true;
+
+  if (len < 2 || input[1] != 0x42)
+    return false;
+
+  if (parse_korg_search_reply (input, len, ev))
+    return true;
+
+  if (len < 7)
+    return false;
+
+  msg_len = len - 7;
+
+  if (msg_len < 1)
+    return false;
+
+  if (msg_len - 1 > KORG_SCENE_MAX_SIZE)
+    return false;
+
+  switch (input[6])
+  {
+    case 0x21: ev->type = KORG_WRITE_COMPLETE; return true;
+    case 0x22: ev->type = KORG_WRITE_ERROR; return true;
+    case 0x23: ev->type = KORG_ACK; return true;
+    case 0x24: ev->type = KORG_NAK; return true;
+    case 0x40:
+      ev->type = KORG_SCENE_DUMP;
+      copy_korg_data_to_ev (&input[7], msg_len - 1, ev);
+      return true;
+    case 0x41:
+      if (msg_len != 5) return false;
+      ev->type = KORG_PARAMETER_CHANGE;
+      ev->parameter.id = input[7];
+      ev->parameter.sub_id = input[8];
+      ev->parameter.value = input[10] << 7 | input[9];
+      return true;
+    default:
+      return false;
+  }
+
+  return false;
+}
+
+static int
+korg_change_scene_q_micro (uint8_t dev_id[4], uint8_t scene_id, uint8_t *query, int *query_size)
+{
+  fprintf (stderr, "%s(): unsupported\n", __func__);
+  return -EINVAL;
+}
+
+static int
+korg_read_scene_q_micro (uint8_t dev_id[4], uint8_t scene_id, uint8_t *query, int *query_size)
+{
+  uint8_t q[] = {0xf0, 0x42, 0x40, dev_id[0], dev_id[1], dev_id[2], 0x10, 0xf7};
+
+  if (*query_size < sizeof (q))
+  {
+    fprintf (stderr, "%s(): insufficient size: %d < %ld\n", __func__, *query_size, sizeof q);
+    return -EINVAL;
+  }
+
+  memcpy (query, q, sizeof (q));
+
+  *query_size = sizeof (q);
+
+  return 0;
+}
+
+static int
+korg_save_scene_q_micro (uint8_t dev_id[4], uint8_t scene_id, uint8_t *query, int *query_size)
+{
+  uint8_t q[] = {0xf0, 0x42, 0x40, dev_id[0], dev_id[1], dev_id[2], 0x11, 0xf7};
+
+  if (*query_size < sizeof (q))
+  {
+    fprintf (stderr, "%s(): insufficient size: %d < %ld\n", __func__, *query_size, sizeof q);
+    return -EINVAL;
+  }
+
+  memcpy (query, q, sizeof (q));
+
+  *query_size = sizeof (q);
+
+  return 0;
+}
+
+static int
+korg_write_scene_q_micro (uint8_t dev_id[4], uint8_t scene_id, uint8_t *query, int *query_size, uint8_t *data, uint16_t size)
+{
+  uint8_t q[] = {0xf0, 0x42, 0x40, dev_id[0], dev_id[1], dev_id[2], 0x40};
+  uint16_t encoded_size = size / 7 * 8 + size % 7 + (size % 7 ? 1 : 0) + 1;
+  int cur_query_size = sizeof (q) + encoded_size + 1;
+  int cur = sizeof (q);
+
+  if (size > KORG_SCENE_MAX_SIZE)
+    return -EINVAL;
+
+  if (*query_size < cur_query_size)
+  {
+    fprintf (stderr, "%s(): insufficient size: %d < %d\n", __func__, *query_size, cur_query_size);
+    return -EINVAL;
+  }
+
+  memcpy (query, q, sizeof (q));
+
+  cur += copy_ev_to_korg_data (&query[cur], data, size);
+
+  query[cur++] = 0xf7;
+
+  *query_size = cur;
+
+  return 0;
+}
+
 korg_proto_t korg_p[KORG_PROTO_N] = {
   {
     .parse_message = parse_korg_message_nano,
@@ -1309,6 +1438,13 @@ korg_proto_t korg_p[KORG_PROTO_N] = {
     .read_scene_q = korg_read_scene_q_nano_studio,
     .save_scene_q = korg_save_scene_q_nano_studio,
     .write_scene_q = korg_write_scene_q_nano_studio,
+  },
+  {
+    .parse_message = parse_korg_message_micro,
+    .change_scene_q = korg_change_scene_q_micro,
+    .read_scene_q = korg_read_scene_q_micro,
+    .save_scene_q = korg_save_scene_q_micro,
+    .write_scene_q = korg_write_scene_q_micro,
   },
 };
 
