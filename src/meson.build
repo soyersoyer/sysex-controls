@@ -234,6 +234,18 @@ sc_sources = [
   'keysteppro/ksp-touch-strip-page.c',
   'keysteppro/ksp-track-channel-page.c',
 
+  'microaudio/kma-book.c',
+  'microaudio/kma-compressor.c',
+  'microaudio/kma-compressor-page.c',
+  'microaudio/kma-filter-lfo-page.c',
+  'microaudio/kma-filter-page.c',
+  'microaudio/kma-filter-routing-page.c',
+  'microaudio/kma-global-page.c',
+  'microaudio/kma-midi-page.c',
+  'microaudio/kma-noise-gate-page.c',
+  'microaudio/kma-noise-gate.c',
+  'microaudio/kma-routing-page.c',
+
   'microlab/microlab-book.c',
   'microlab/microlab-hold-page.c',
   'microlab/microlab-keyboard-page.c',

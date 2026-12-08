@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<interface>
+  <requires lib="gtk" version="4.0"/>
+  <requires lib="libadwaita" version="1.0"/>
+  <template class="KmaNoiseGatePage" parent="ScNavigationPage">
+    <property name="title" translatable="yes">Noise Gate</property>
+    <property name="child">
+      <object class="AdwToolbarView">
+        <child type="top"><object class="AdwHeaderBar"/></child>
+        <property name="content">
+          <object class="ScPreferencesPage">
+
+            <child>
+              <object class="KmaNoiseGate">
+                <property name="title">Channel 1 / 1-2</property>
+                <property name="control-id-offset">0x00</property>
+              </object>
+            </child>
+
+            <child>
+              <object class="KmaNoiseGate">
+                <property name="title">Channel 2</property>
+                <property name="control-id-offset">0x04</property>
+              </object>
+            </child>
+
+          </object>
+        </property>
+      </object>
+    </property>
+
+  </template>
+</interface>

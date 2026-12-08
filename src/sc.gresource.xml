@@ -221,6 +221,18 @@
     <file preprocess="xml-stripblanks">keysteppro/ksp-touch-strip-page.ui</file>
     <file preprocess="xml-stripblanks">keysteppro/ksp-track-channel-page.ui</file>
 
+    <file preprocess="xml-stripblanks">microaudio/kma-book.ui</file>
+    <file preprocess="xml-stripblanks">microaudio/kma-compressor.ui</file>
+    <file preprocess="xml-stripblanks">microaudio/kma-compressor-page.ui</file>
+    <file preprocess="xml-stripblanks">microaudio/kma-filter-lfo-page.ui</file>
+    <file preprocess="xml-stripblanks">microaudio/kma-filter-page.ui</file>
+    <file preprocess="xml-stripblanks">microaudio/kma-filter-routing-page.ui</file>
+    <file preprocess="xml-stripblanks">microaudio/kma-global-page.ui</file>
+    <file preprocess="xml-stripblanks">microaudio/kma-midi-page.ui</file>
+    <file preprocess="xml-stripblanks">microaudio/kma-noise-gate-page.ui</file>
+    <file preprocess="xml-stripblanks">microaudio/kma-noise-gate.ui</file>
+    <file preprocess="xml-stripblanks">microaudio/kma-routing-page.ui</file>
+
     <file preprocess="xml-stripblanks">microlab/microlab-book.ui</file>
     <file preprocess="xml-stripblanks">microlab/microlab-hold-page.ui</file>
     <file preprocess="xml-stripblanks">microlab/microlab-keyboard-page.ui</file>

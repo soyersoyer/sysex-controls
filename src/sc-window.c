@@ -32,6 +32,7 @@
 #include "mpkmini/amm-book.h"
 #include "mpkmini2/amm2-book.h"
 #include "mpkmini3/amm3-book.h"
+#include "microaudio/kma-book.h"
 #include "nanokey1/nk1-book.h"
 #include "nanokey2/nk2-book.h"
 #include "nanokontrol1/nkl1-book.h"
@@ -80,6 +81,7 @@ static controller_t controllers[] = {
   {"Arturia MINILAB", "MiniLab", ml_book_get_type},
   {"Arturia MiniLab mkII", "ML mkII", ml2_book_get_type},
   {"Minilab3", "MiniLab 3", ml3_book_get_type},
+  {"microAUDIO", "mAUDIO", kma_book_get_type},
   {"nanoKEY", "nanoKEY", nk1_book_get_type},
   {"nanoKEY2", "nanoKEY2", nk2_book_get_type},
   {"nanoKONTROL", "nanoKONTROL", nkl1_book_get_type},
