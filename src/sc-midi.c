@@ -1544,6 +1544,13 @@ sc_midi_korg_device_inquiry (snd_seq_t *seq, snd_seq_addr_t addr, uint8_t data[9
   snd_seq_event_t seq_ev;
   int err;
 
+  err = snd_seq_drop_input (seq);
+  if (err < 0)
+  {
+    fprintf (stderr, "%s(): snd_seq_drop_input failed %d\n", __func__, err);
+    return err;
+  }
+
   snd_seq_ev_clear (&seq_ev);
   snd_seq_ev_set_source (&seq_ev, 0);
   snd_seq_ev_set_dest (&seq_ev, addr.client, addr.port);
@@ -1628,6 +1635,13 @@ sc_midi_korg_change_scene (snd_seq_t *seq, snd_seq_addr_t addr, enum korg_proto 
   if (err < 0)
     return err;
 
+  err = snd_seq_drop_input (seq);
+  if (err < 0)
+  {
+    fprintf (stderr, "%s(): snd_seq_drop_input failed %d\n", __func__, err);
+    return err;
+  }
+
   err = sc_midi_korg_read_channel(seq, addr, p, &channel);
   if (err < 0)
     return err;
@@ -1678,6 +1692,13 @@ sc_midi_korg_read_scene (snd_seq_t *seq, snd_seq_addr_t addr, enum korg_proto p,
   err = korg_p[p].read_scene_q (dev_id, scene_id, query, &query_size);
   if (err < 0)
     return err;
+
+  err = snd_seq_drop_input (seq);
+  if (err < 0)
+  {
+    fprintf (stderr, "%s(): snd_seq_drop_input failed %d\n", __func__, err);
+    return err;
+  }
 
   err = sc_midi_korg_read_channel(seq, addr, p, &channel);
   if (err < 0)
@@ -1781,6 +1802,13 @@ sc_midi_korg_write_scene (snd_seq_t *seq, snd_seq_addr_t addr, enum korg_proto p
   err = korg_p[p].write_scene_q (dev_id, scene_id, query, &query_size, data, size);
   if (err < 0)
     return err;
+
+  err = snd_seq_drop_input (seq);
+  if (err < 0)
+  {
+    fprintf (stderr, "%s(): snd_seq_drop_input failed %d\n", __func__, err);
+    return err;
+  }
 
   err = sc_midi_korg_read_channel(seq, addr, p, &channel);
   if (err < 0)
