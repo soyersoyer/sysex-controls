@@ -50,7 +50,7 @@ korg_firmware_info_group_update_gui (ScControl *control)
   char version[12];
   uint8_t *d = self->data;
 
-  sprintf(version, "%d.%d", (d[8]<<7) + d[7], (d[6]<<7) + d[5]);
+  sprintf(version, "%d.%02d", d[8]<<7 | d[7], d[6]<<7 | d[5]);
 
   adw_action_row_set_subtitle (self->firmware_version, version);
 }
