@@ -1,4 +1,4 @@
-## This project has been archived. Moved to https://codeberg.org/soyer/sysex-controls
+## This project has been moved to https://codeberg.org/soyer/sysex-controls
 
 # SysEx Controls for Linux
 
