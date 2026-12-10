@@ -53,6 +53,7 @@ sc_sources = [
   'sc-pc-row.c',
   'sc-preferences-group.c',
   'sc-preferences-page.c',
+  'sc-rgb-color-row.c',
   'sc-window.c',
   'main.c',
 
