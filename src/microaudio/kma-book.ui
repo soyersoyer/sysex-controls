@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<interface>
+  <requires lib="gtk" version="4.0"/>
+  <requires lib="libadwaita" version="1.0"/>
+  <template class="KmaBook" parent="KorgBook">
+    <property name="child">
+      <object class="AdwNavigationView">
+
+        <child>
+          <object class="KmaGlobalPage">
+            <property name="title" translatable="yes">Global</property>
+          </object>
+        </child>
+
+      </object>
+    </property>
+  </template>
+</interface>
