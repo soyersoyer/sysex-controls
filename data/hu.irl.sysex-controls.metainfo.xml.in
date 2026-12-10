@@ -20,6 +20,7 @@ This is a Linux alternative to the MIDI Control Center software.
 </p>
 <p>These devices are supported and tested:</p>
 <ul>
+<li>Akai LPD8</li>
 <li>Akai MPK Mini</li>
 <li>Akai MPK Mini mk2</li>
 <li>Akai MPK Mini mk3</li>
