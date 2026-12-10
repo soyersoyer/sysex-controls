@@ -13,6 +13,7 @@ typedef struct
 {
   enum korg_proto p;
   uint8_t dev_id[4];
+  uint8_t dev_inquiry[9];
 } KorgBookPrivate;
 
 G_DEFINE_TYPE_WITH_PRIVATE (KorgBook, korg_book, SC_TYPE_BOOK)
@@ -99,13 +100,15 @@ korg_book_write_scene (KorgBook *self, uint8_t scene_id, uint8_t *data, uint16_t
 int
 korg_book_device_inquiry (KorgBook *self, uint8_t data[9])
 {
-  ScBook *sc_book;
+  KorgBookPrivate *priv;
 
   g_return_val_if_fail (KORG_IS_BOOK (self), -EINVAL);
 
-  sc_book = SC_BOOK (self);
+  priv = korg_book_get_instance_private (self);
 
-  return sc_midi_korg_device_inquiry (sc_book_get_seq (sc_book), sc_book_get_addr (sc_book), data);
+  memcpy (data, priv->dev_inquiry, 9);
+
+  return 0;
 }
 
 void korg_book_use_dummy (ScBook *self)
@@ -115,6 +118,16 @@ void korg_book_use_dummy (ScBook *self)
   klass->read_scene = sc_midi_korg_dummy_read_scene;
   klass->write_scene = sc_midi_korg_dummy_write_scene;
   klass->save_scene = sc_midi_korg_dummy_save_scene;
+}
+
+static int
+korg_book_get_inquiry (KorgBook *self)
+{
+  KorgBookPrivate *priv = korg_book_get_instance_private (self);
+  ScBook *sc_book = SC_BOOK (self);
+
+  sc_midi_korg_device_inquiry (sc_book_get_seq (sc_book), sc_book_get_addr (sc_book), priv->dev_inquiry); 
+  return false;
 }
 
 static void
@@ -129,4 +142,6 @@ korg_book_init (KorgBook *self)
   g_type_ensure (KORG_TYPE_SCENE_ROW);
 
   korg_book_set_proto (self, KORG_PROTO_NANO);
+
+  g_idle_add (G_SOURCE_FUNC (korg_book_get_inquiry), self);
 }
