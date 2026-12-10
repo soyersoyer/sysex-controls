@@ -11,7 +11,7 @@
           <object class="ScPreferencesPage">
 
             <child>
-              <object class="KorgFirmwareInfoGroup"/>
+              <object class="KorgFirmwareInfoGroup" id="fwinfo"/>
             </child>
 
             <child>
@@ -46,6 +46,7 @@
 
                 <child>
                   <object class="ScActionRow">
+                    <binding name="visible"><lookup name="member-id">fwinfo</lookup></binding>
                     <property name="title" translatable="yes">Filter</property>
                     <property name="target-page">KmaFilterPage</property>
                     <property name="control-id-offset">0x00</property>
