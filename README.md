@@ -1,3 +1,5 @@
+## This project has been archived. Moved to https://codeberg.org/soyer/sysex-controls
+
 # SysEx Controls for Linux
 
 <img align="left" height="80" src="https://github.com/soyersoyer/sysex-controls/raw/main/data/icons/hicolor/scalable/apps/hu.irl.sysex-controls.svg">
