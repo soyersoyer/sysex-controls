@@ -9,6 +9,7 @@ and changing them and writing back to the device.
 This is a Linux alternative to the MIDI Control Center software.
 
 These devices are supported and tested:
+- Akai LPD8 mk2
 - Akai MPK Mini
 - Akai MPK Mini mk2
 - Akai MPK Mini mk3

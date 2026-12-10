@@ -1,0 +1,212 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<interface>
+  <requires lib="gtk" version="4.0"/>
+  <requires lib="libadwaita" version="1.0"/>
+  <template class="Lpd82PadPage" parent="ScNavigationPage">
+    <property name="title" translatable="yes">Pad</property>
+    <property name="child">
+      <object class="AdwToolbarView">
+        <child type="top"><object class="AdwHeaderBar"/></child>
+        <property name="content">
+          <object class="ScPreferencesPage">
+
+            <child>
+              <object class="AdwPreferencesGroup">
+
+                <child>
+                  <object class="ScChRowGlob">
+                    <child><object class="MmControl"><property name="id">0x03</property></object></child>
+                  </object>
+                </child>
+
+              </object>
+            </child>
+
+            <child>
+              <object class="AdwPreferencesGroup">
+
+                <child>
+                  <object class="ScNoteRow">
+                    <child><object class="MmControl"><property name="id">0x00</property></object></child>
+                  </object>
+                </child>
+
+                <child>
+                  <object class="ScCcRow">
+                    <child><object class="MmControl"><property name="id">0x01</property></object></child>
+                  </object>
+                </child>
+
+                <child>
+                  <object class="ScPcRow">
+                    <child><object class="MmControl"><property name="id">0x02</property></object></child>
+                  </object>
+                </child>
+
+              </object>
+            </child>
+
+            <child>
+              <object class="AdwPreferencesGroup">
+                <property name="title" translatable="yes">Color</property>
+
+                <child>
+                  <object class="AdwSpinRow" id="inactive_color_r">
+                    <property name="visible">no</property>
+                    <child>
+                      <object class="MmControl">
+                        <property name="id">0x04</property>
+                        <property name="size">2</property>
+                        <property name="bigendian">true</property>
+                      </object>
+                    </child>
+                    <property name="title" translatable="yes">Color Red</property>
+                    <property name="adjustment">
+                      <object class="GtkAdjustment">
+                        <property name="lower">0</property>
+                        <property name="upper">255</property>
+                        <property name="page-increment">10</property>
+                        <property name="step-increment">1</property>
+                      </object>
+                    </property>
+                  </object>
+                </child>
+
+                <child>
+                  <object class="AdwSpinRow" id="inactive_color_g">
+                    <property name="visible">no</property>
+                    <child>
+                      <object class="MmControl">
+                        <property name="id">0x06</property>
+                        <property name="size">2</property>
+                        <property name="bigendian">true</property>
+                      </object>
+                    </child>
+                    <property name="title" translatable="yes">Color Green</property>
+                    <property name="adjustment">
+                      <object class="GtkAdjustment">
+                        <property name="lower">0</property>
+                        <property name="upper">255</property>
+                        <property name="page-increment">10</property>
+                        <property name="step-increment">1</property>
+                      </object>
+                    </property>
+                  </object>
+                </child>
+
+                <child>
+                  <object class="AdwSpinRow" id="inactive_color_b">
+                    <property name="visible">no</property>
+                    <child>
+                      <object class="MmControl">
+                        <property name="id">0x08</property>
+                        <property name="size">2</property>
+                        <property name="bigendian">true</property>
+                      </object>
+                    </child>
+                    <property name="title" translatable="yes">Color Blue</property>
+                    <property name="adjustment">
+                      <object class="GtkAdjustment">
+                        <property name="lower">0</property>
+                        <property name="upper">255</property>
+                        <property name="page-increment">10</property>
+                        <property name="step-increment">1</property>
+                      </object>
+                    </property>
+                  </object>
+                </child>
+
+                <child>
+                  <object class="ScRgbColorRow">
+                    <property name="title" translatable="yes">Inactive</property>
+                    <property name="r">inactive_color_r</property>
+                    <property name="g">inactive_color_g</property>
+                    <property name="b">inactive_color_b</property>
+                  </object>
+                </child>
+
+                <child>
+                  <object class="AdwSpinRow" id="active_color_r">
+                    <property name="visible">no</property>
+                    <child>
+                      <object class="MmControl">
+                        <property name="id">0x0a</property>
+                        <property name="size">2</property>
+                        <property name="bigendian">true</property>
+                      </object>
+                    </child>
+                    <property name="title" translatable="yes">Color Red</property>
+                    <property name="adjustment">
+                      <object class="GtkAdjustment">
+                        <property name="lower">0</property>
+                        <property name="upper">255</property>
+                        <property name="page-increment">10</property>
+                        <property name="step-increment">1</property>
+                      </object>
+                    </property>
+                  </object>
+                </child>
+
+                <child>
+                  <object class="AdwSpinRow" id="active_color_g">
+                    <property name="visible">no</property>
+                    <child>
+                      <object class="MmControl">
+                        <property name="id">0x0c</property>
+                        <property name="size">2</property>
+                        <property name="bigendian">true</property>
+                      </object>
+                    </child>
+                    <property name="title" translatable="yes">Color Green</property>
+                    <property name="adjustment">
+                      <object class="GtkAdjustment">
+                        <property name="lower">0</property>
+                        <property name="upper">255</property>
+                        <property name="page-increment">10</property>
+                        <property name="step-increment">1</property>
+                      </object>
+                    </property>
+                  </object>
+                </child>
+
+                <child>
+                  <object class="AdwSpinRow" id="active_color_b">
+                    <property name="visible">no</property>
+                    <child>
+                      <object class="MmControl">
+                        <property name="id">0x0e</property>
+                        <property name="size">2</property>
+                        <property name="bigendian">true</property>
+                      </object>
+                    </child>
+                    <property name="title" translatable="yes">Color Blue</property>
+                    <property name="adjustment">
+                      <object class="GtkAdjustment">
+                        <property name="lower">0</property>
+                        <property name="upper">255</property>
+                        <property name="page-increment">10</property>
+                        <property name="step-increment">1</property>
+                      </object>
+                    </property>
+                  </object>
+                </child>
+
+                <child>
+                  <object class="ScRgbColorRow">
+                    <property name="title" translatable="yes">Active</property>
+                    <property name="r">active_color_r</property>
+                    <property name="g">active_color_g</property>
+                    <property name="b">active_color_b</property>
+                  </object>
+                </child>
+
+              </object>
+            </child>
+
+          </object>
+        </property>
+      </object>
+    </property>
+
+  </template>
+</interface>

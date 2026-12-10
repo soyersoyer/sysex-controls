@@ -235,6 +235,13 @@ sc_sources = [
   'keysteppro/ksp-touch-strip-page.c',
   'keysteppro/ksp-track-channel-page.c',
 
+  'lpd82/lpd82-book.c',
+  'lpd82/lpd82-knob-page.c',
+  'lpd82/lpd82-knobs-page.c',
+  'lpd82/lpd82-pad-page.c',
+  'lpd82/lpd82-pads-page.c',
+  'lpd82/lpd82-program-page.c',
+
   'microlab/microlab-book.c',
   'microlab/microlab-hold-page.c',
   'microlab/microlab-keyboard-page.c',

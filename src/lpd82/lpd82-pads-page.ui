@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<interface>
+  <requires lib="gtk" version="4.0"/>
+  <requires lib="libadwaita" version="1.0"/>
+  <template class="Lpd82PadsPage" parent="ScNavigationPage">
+    <property name="title" translatable="yes">Pads</property>
+    <property name="child">
+      <object class="AdwToolbarView">
+        <child type="top"><object class="AdwHeaderBar"/></child>
+        <property name="content">
+          <object class="ScPreferencesPage">
+
+            <child>
+              <object class="AdwPreferencesGroup">
+
+                <child>
+                  <object class="ScComboRow">
+                    <child><object class="MmControl"><property name="id">0x01</property></object></child>
+                    <property name="title" translatable="yes">Aftertouch</property>
+                    <property name="model">
+                      <object class="ScControlValueList">
+                        <items>
+                          <item>Off</item>
+                          <item>Channel</item>
+                          <item>Polyphonic</item>
+                        </items>
+                      </object>
+                    </property>
+                  </object>
+                </child>
+
+                <child>
+                  <object class="AdwSwitchRow">
+                    <child>
+                      <object class="MmControl">
+                        <property name="id">0x02</property>
+                        <property name="inverted">yes</property>
+                      </object>
+                    </child>
+                    <property name="title" translatable="yes">Full level</property>
+                  </object>
+                </child>
+
+                <child>
+                  <object class="ScComboRow">
+                    <child><object class="MmControl"><property name="id">0x03</property></object></child>
+                    <property name="title" translatable="yes">Trigger</property>
+                    <property name="model">
+                      <object class="ScControlValueList">
+                        <items>
+                          <item>Momentary</item>
+                          <item>Toggle</item>
+                        </items>
+                      </object>
+                    </property>
+                  </object>
+                </child>
+
+              </object>
+            </child>
+
+            <child>
+              <object class="AdwPreferencesGroup">
+
+                <child>
+                  <object class="ScActionRow">
+                    <property name="title" translatable="yes">Pad 5</property>
+                    <property name="target-page">Lpd82PadPage</property>
+                    <property name="control-id-offset">0x44</property>
+                    <signal name="activated" handler="sc_action_nav_push"/>
+                  </object>
+                </child>
+
+                <child>
+                  <object class="ScActionRow">
+                    <property name="title" translatable="yes">Pad 6</property>
+                    <property name="target-page">Lpd82PadPage</property>
+                    <property name="control-id-offset">0x54</property>
+                    <signal name="activated" handler="sc_action_nav_push"/>
+                  </object>
+                </child>
+
+                <child>
+                  <object class="ScActionRow">
+                    <property name="title" translatable="yes">Pad 7</property>
+                    <property name="target-page">Lpd82PadPage</property>
+                    <property name="control-id-offset">0x64</property>
+                    <signal name="activated" handler="sc_action_nav_push"/>
+                  </object>
+                </child>
+
+                <child>
+                  <object class="ScActionRow">
+                    <property name="title" translatable="yes">Pad 8</property>
+                    <property name="target-page">Lpd82PadPage</property>
+                    <property name="control-id-offset">0x74</property>
+                    <signal name="activated" handler="sc_action_nav_push"/>
+                  </object>
+                </child>
+
+              </object>
+            </child>
+
+            <child>
+              <object class="AdwPreferencesGroup">
+
+                <child>
+                  <object class="ScActionRow">
+                    <property name="title" translatable="yes">Pad 1</property>
+                    <property name="target-page">Lpd82PadPage</property>
+                    <property name="control-id-offset">0x04</property>
+                    <signal name="activated" handler="sc_action_nav_push"/>
+                  </object>
+                </child>
+
+                <child>
+                  <object class="ScActionRow">
+                    <property name="title" translatable="yes">Pad 2</property>
+                    <property name="target-page">Lpd82PadPage</property>
+                    <property name="control-id-offset">0x14</property>
+                    <signal name="activated" handler="sc_action_nav_push"/>
+                  </object>
+                </child>
+
+                <child>
+                  <object class="ScActionRow">
+                    <property name="title" translatable="yes">Pad 3</property>
+                    <property name="target-page">Lpd82PadPage</property>
+                    <property name="control-id-offset">0x24</property>
+                    <signal name="activated" handler="sc_action_nav_push"/>
+                  </object>
+                </child>
+
+                <child>
+                  <object class="ScActionRow">
+                    <property name="title" translatable="yes">Pad 4</property>
+                    <property name="target-page">Lpd82PadPage</property>
+                    <property name="control-id-offset">0x34</property>
+                    <signal name="activated" handler="sc_action_nav_push"/>
+                  </object>
+                </child>
+
+              </object>
+            </child>
+
+          </object>
+        </property>
+      </object>
+    </property>
+
+  </template>
+</interface>
