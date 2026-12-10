@@ -11,6 +11,7 @@
 #include "sc-pc-row.h"
 #include "sc-preferences-group.h"
 #include "sc-preferences-page.h"
+#include "sc-rgb-color-row.h"
 #include "sc-midi.h"
 #include "sc-window.h"
 
@@ -143,4 +144,5 @@ sc_book_init (ScBook *self)
   g_type_ensure (SC_TYPE_PC_ROW);
   g_type_ensure (SC_TYPE_PREFERENCES_GROUP);
   g_type_ensure (SC_TYPE_PREFERENCES_PAGE);
+  g_type_ensure (SC_TYPE_RGB_COLOR_ROW);
 }

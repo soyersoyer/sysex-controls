@@ -38,6 +38,7 @@
     <file preprocess="xml-stripblanks">sc-controller-row.ui</file>
     <file preprocess="xml-stripblanks">sc-note-row.ui</file>
     <file preprocess="xml-stripblanks">sc-pc-row.ui</file>
+    <file preprocess="xml-stripblanks">sc-rgb-color-row.ui</file>
     <file preprocess="xml-stripblanks">sc-window.ui</file>
 
     <file preprocess="xml-stripblanks">beatstep/bs-book.ui</file>
@@ -220,6 +221,13 @@
     <file preprocess="xml-stripblanks">keysteppro/ksp-sync-page.ui</file>
     <file preprocess="xml-stripblanks">keysteppro/ksp-touch-strip-page.ui</file>
     <file preprocess="xml-stripblanks">keysteppro/ksp-track-channel-page.ui</file>
+
+    <file preprocess="xml-stripblanks">lpd82/lpd82-book.ui</file>
+    <file preprocess="xml-stripblanks">lpd82/lpd82-knob-page.ui</file>
+    <file preprocess="xml-stripblanks">lpd82/lpd82-knobs-page.ui</file>
+    <file preprocess="xml-stripblanks">lpd82/lpd82-pad-page.ui</file>
+    <file preprocess="xml-stripblanks">lpd82/lpd82-pads-page.ui</file>
+    <file preprocess="xml-stripblanks">lpd82/lpd82-program-page.ui</file>
 
     <file preprocess="xml-stripblanks">microlab/microlab-book.ui</file>
     <file preprocess="xml-stripblanks">microlab/microlab-hold-page.ui</file>

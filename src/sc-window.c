@@ -21,6 +21,7 @@
 #include "keystep32/ks32-book.h"
 #include "keystep37/ks37-book.h"
 #include "keysteppro/ksp-book.h"
+#include "lpd82/lpd82-book.h"
 #include "microlab/microlab-book.h"
 #include "microlab3/microlab3-book.h"
 #include "minibrute2/mb2-book.h"
@@ -86,6 +87,7 @@ static controller_t controllers[] = {
   {"nanoKONTROL2", "nanoKONTROL2", nkl2_book_get_type},
   {"nanoPAD", "nanoPAD", np1_book_get_type},
   {"nanoPAD2", "nanoPAD2", np2_book_get_type},
+  {"LPD8 mk2", "LPD8 mk2", lpd82_book_get_type},
   {"MPD218", "MPD218", mpd218_book_get_type},
   {"MPK mini", "MPK mini", amm_book_get_type},
   {"MPKmini2", "MPK mini 2", amm2_book_get_type},
